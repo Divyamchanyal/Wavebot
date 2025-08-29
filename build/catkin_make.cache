@@ -1,0 +1,2 @@
+wavebot_description:wavebot_vision
+-DCATKIN_DEVEL_PREFIX=/home/divyam/wavebot_ws/devel -DCMAKE_INSTALL_PREFIX=/home/divyam/wavebot_ws/install -G Unix Makefiles

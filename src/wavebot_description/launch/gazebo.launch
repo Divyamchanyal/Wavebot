@@ -1,0 +1,18 @@
+<launch>
+  <!-- Load robot description -->
+  <param name="robot_description" command="$(find xacro)/xacro '$(find wavebot_description)/urdf/wavebot.urdf.xacro'" />
+
+  <!-- Load controllers config -->
+  <rosparam file="$(find wavebot_description)/config/joint_control.yaml" command="load"/>
+
+  <!-- Spawn robot into Gazebo -->
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model" output="screen"
+        args="-param robot_description -urdf -model wavebot" />
+
+  <!-- Controller Spawner -->
+  <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false" output="screen"
+        args="joint_state_controller arm_controller"/>
+
+  <!-- Launch Gazebo -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch"/>
+</launch>

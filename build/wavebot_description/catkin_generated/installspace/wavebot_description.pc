@@ -1,0 +1,8 @@
+prefix=/home/divyam/wavebot_ws/install
+
+Name: wavebot_description
+Description: Description of wavebot_description
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

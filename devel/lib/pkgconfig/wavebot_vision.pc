@@ -1,0 +1,8 @@
+prefix=/home/divyam/wavebot_ws/devel
+
+Name: wavebot_vision
+Description: Description of wavebot_vision
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
